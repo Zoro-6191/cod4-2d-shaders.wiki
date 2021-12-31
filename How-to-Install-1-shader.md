@@ -7,7 +7,7 @@ Let's say you just need 1 of the shader materials named `test_1234`, this is how
 - Open `cod4/source_data/2d-mats.gdt`
 - Select `test_1234` from left pane
 
-    ![](previews/md/2021-12-30-18-00-22.png)
+    ![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/md/2021-12-30-18-00-22.png)
 - Hit <kbd>F10</kbd> to compile and create materials
 - Check if `raw/materials/test_1234` exists
 
@@ -26,7 +26,7 @@ Now compile .hlsl file pairs
     ![](previews/md/2021-12-30-18-13-07.png)
 - Type `shader_tool 2d_test_1234` and hit <kbd>Enter</kbd>
 - It should show something like this:
-    ![](previews/md/2021-12-30-18-20-17.png)
+    ![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/md/2021-12-30-18-20-17.png)
 
 Now you can compile your mod/map and compilation should be successful.
 If it's unsuccessful, check if you have pasted files correctly.
@@ -48,4 +48,4 @@ itemDef
 ```
 Should look exactly like this:
 
-![](previews/test_1234.gif)
+![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/test_1234.gif)
