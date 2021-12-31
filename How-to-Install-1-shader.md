@@ -2,7 +2,7 @@ Let's say you just need 1 of the shader materials named `test_1234`, this is how
 
 - Be sure that you have [Modtools](https://github.com/promod/CoD4-Mod-Tools) properly installed.
 - Copy and Paste `deffiles/materials/z_test_1234.template`
-    ![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/md/2021-12-30-17-34-31.png)
+    ![](../previews/md/2021-12-30-17-34-31.png)
 - Copy and Paste `2d-mats.gdt` to `cod4/source_data/` (recommended)
 - Open `cod4/source_data/2d-mats.gdt`
 - Select `test_1234` from left pane
