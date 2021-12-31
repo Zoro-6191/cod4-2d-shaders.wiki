@@ -11,3 +11,5 @@ Hierarchy:
     > `raw/shader_bin/(ps and vs file pair)`
 
 File names are generally not important, except when compiling .hlsl file pair from `raw/shader_bin/shader_src`. They must contain `ps_3_0_(name).hlsl` and `vs_3_0_(name).hlsl`
+
+`shader_tool.exe` uses `raw/shader_bin/shader_src/fxc.exe` to compile `ps`(pixel shader) and `vs`(vertex shader)
