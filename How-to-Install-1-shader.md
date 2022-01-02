@@ -35,6 +35,9 @@ If it's unsuccessful, check if you have pasted files correctly.
 
 
 >Test it in-game:
+
+in .csv: `material,test_1234`
+
 ```
 itemDef
 {
@@ -50,3 +53,5 @@ itemDef
 Should look exactly like this:
 
 ![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/test_1234.gif)
+
+Don't forget to ⭐ the repo if it helped
