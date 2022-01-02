@@ -21,7 +21,7 @@ Just having the materials won't work. You need to have required files in folders
 Now compile .hlsl file pairs
 
 - Go to `raw/shader_bin/`
-- Create a folder named `backup` (or else you'll need to run shader_tool in administrator mode)
+- Create a folder named `backups` (or else you'll need to run shader_tool in administrator mode)
 - Click on address bar
 - Type `cmd` and press <kbd>Enter</kbd>
     ![](previews/md/2021-12-30-18-13-07.png)
