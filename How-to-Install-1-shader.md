@@ -10,7 +10,7 @@ Let's say you just need 1 of the shader materials named `test_1234`, this is how
 - Hit <kbd>F10</kbd> to compile and create materials
 - Check if `raw/materials/test_1234` exists
 
-Just having the materials won't work. You need to have required files in folders `statemaps, techsets, techsets/sm2, techniques` and must compile .hlsl file pair in `raw/shader_bin/shader_src`
+### ⚠️ Just having the materials won't work. You need to have required files in folders `statemaps, techsets, techsets/sm2, techniques` and must compile .hlsl file pair in `raw/shader_bin/shader_src`
 
 - Copy and Paste `raw/statemaps/default2d_alpha.sm`
 - Copy and Paste `raw/techsets/hud_test_1234.techset` and `raw/techsets/sm2/hud_test_1234.techset`
