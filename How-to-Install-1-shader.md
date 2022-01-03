@@ -22,10 +22,10 @@ Now compile .hlsl file pairs
 - Go to `raw/shader_bin/`
 - Create a folder named `backups` (or else you'll need to run shader_tool in administrator mode)
 - Click on address bar
-- Type `cmd` and press <kbd>Enter</kbd>
+- Type `cmd` and press <kbd>Enter</kbd><br>
     [![ss](https://drive.google.com/uc?export=view&id=1rFC3sRYqa0Kly2lo0cgQHTebR-o1IZGK)](https://drive.google.com/file/d/1rFC3sRYqa0Kly2lo0cgQHTebR-o1IZGK/view)
 - Type `shader_tool 2d_test_1234` and hit <kbd>Enter</kbd>
-- It should show something like this:
+- It should show something like this:<br>
     [![ss](https://drive.google.com/uc?export=view&id=1ZwqG8wFJVbjsId-Mz_n0YjQUF6b1dCAY)](https://drive.google.com/file/d/1ZwqG8wFJVbjsId-Mz_n0YjQUF6b1dCAY/view)
 
 Now you can compile your mod/map and compilation should be successful.
@@ -49,7 +49,7 @@ itemDef
     visible			1
 }
 ```
-Should look exactly like this:
+Should look exactly like this:<br>
 
 [![test_1234](https://drive.google.com/uc?export=view&id=1kJ8st7wUWRSUwloJh5OdkGnpVFv7bLzp)](https://drive.google.com/file/d/1kJ8st7wUWRSUwloJh5OdkGnpVFv7bLzp/view)
 
