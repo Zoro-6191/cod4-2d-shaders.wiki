@@ -1,13 +1,12 @@
 Let's say you just need 1 of the shader materials named `test_1234`, this is how you compile and use it:
 
 - Be sure that you have [Modtools](https://github.com/promod/CoD4-Mod-Tools) properly installed.
-- Copy and Paste `deffiles/materials/z_test_1234.template`
-    ![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/md/2021-12-30-17-34-31.png)
+- Copy and Paste `deffiles/materials/z_test_1234.template`<br>
+    [![ss](https://drive.google.com/uc?export=view&id=1930zvjGgMrxK_4n1MR-H84otJpyYAjYx)](https://drive.google.com/file/d/1930zvjGgMrxK_4n1MR-H84otJpyYAjYx/view)
 - Copy and Paste `2d-mats.gdt` to `cod4/source_data/` (recommended)
 - Open `cod4/source_data/2d-mats.gdt`
-- Select `test_1234` from left pane
-
-    ![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/md/2021-12-30-18-00-22.png)
+- Select `test_1234` from left pane<br>
+    [![ss](https://drive.google.com/uc?export=view&id=1Q3cuPpOS7ZAAXE_fcpHPEEpCEseExj18)](https://drive.google.com/file/d/1Q3cuPpOS7ZAAXE_fcpHPEEpCEseExj18/view)
 - Hit <kbd>F10</kbd> to compile and create materials
 - Check if `raw/materials/test_1234` exists
 
@@ -24,10 +23,10 @@ Now compile .hlsl file pairs
 - Create a folder named `backups` (or else you'll need to run shader_tool in administrator mode)
 - Click on address bar
 - Type `cmd` and press <kbd>Enter</kbd>
-    ![](previews/md/2021-12-30-18-13-07.png)
+    [![ss](https://drive.google.com/uc?export=view&id=1rFC3sRYqa0Kly2lo0cgQHTebR-o1IZGK)](https://drive.google.com/file/d/1rFC3sRYqa0Kly2lo0cgQHTebR-o1IZGK/view)
 - Type `shader_tool 2d_test_1234` and hit <kbd>Enter</kbd>
 - It should show something like this:
-    ![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/md/2021-12-30-18-20-17.png)
+    [![ss](https://drive.google.com/uc?export=view&id=1ZwqG8wFJVbjsId-Mz_n0YjQUF6b1dCAY)](https://drive.google.com/file/d/1ZwqG8wFJVbjsId-Mz_n0YjQUF6b1dCAY/view)
 
 Now you can compile your mod/map and compilation should be successful.
 If it's unsuccessful, check if you have pasted files correctly.
@@ -52,6 +51,6 @@ itemDef
 ```
 Should look exactly like this:
 
-![](https://github.com/Zoro-6191/cod4-2d-shaders/blob/master/previews/test_1234.gif)
+[![test_1234](https://drive.google.com/uc?export=view&id=1kJ8st7wUWRSUwloJh5OdkGnpVFv7bLzp)](https://drive.google.com/file/d/1kJ8st7wUWRSUwloJh5OdkGnpVFv7bLzp/view)
 
-Don't forget to ⭐ the repo if it helped
+Don't forget to ⭐ the repo if it helped 😄
